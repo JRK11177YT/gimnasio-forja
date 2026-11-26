@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Forja Gym: entrenamiento de fuerza, clases dirigidas y entrenadores personales.">
+  <title>Forja Gym · Entrena sin excusas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a href="#" class="logo">FORJA<span>.</span></a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+      <label for="menu-toggle" class="menu-boton" aria-hidden="true"><span></span></label>
+      <nav class="nav">
+        <a href="#clases">Clases</a>
+        <a href="#horario">Horario</a>
+        <a href="#planes">Planes</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#planes" class="boton boton--acento boton--pequeno">Prueba gratis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__fondo" aria-hidden="true"></div>
+      <div class="contenedor hero__contenido">
+        <p class="etiqueta">Abierto 24/7 · 365 días</p>
+        <h1>Forja tu<br><span>mejor versión</span></h1>
+        <p class="hero__sub">Más de 1.200 m² de zona de fuerza, cardio y clases dirigidas. Entrenadores certificados que te acompañan desde el primer día.</p>
+        <div class="hero__botones">
+          <a href="#planes" class="boton boton--acento">Empieza hoy</a>
+          <a href="#clases" class="boton boton--borde">Ver clases</a>
+        </div>
+        <div class="cifras">
+          <div><strong>1.200</strong><span>m² de instalaciones</span></div>
+          <div><strong>40+</strong><span>clases semanales</span></div>
+          <div><strong>15</strong><span>entrenadores</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASES -->
+    <section id="clases" class="seccion">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <p class="etiqueta">Lo que hacemos</p>
+          <h2>Clases para todos los niveles</h2>
+        </div>
+        <div class="clases">
+          <article class="clase">
+            <div class="clase__icono">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg>
+            </div>
+            <h3>Fuerza</h3>
+            <p>Técnica en los básicos: sentadilla, peso muerto y press. Progresión real semana a semana.</p>
+          </article>
+          <article class="clase">
+            <div class="clase__icono">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+            </div>
+            <h3>HIIT</h3>
+            <p>45 minutos de intervalos de alta intensidad para quemar al máximo y mejorar tu resistencia.</p>
+          </article>
+          <article class="clase">
+            <div class="clase__icono">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v6M8 21l4-8 4 8M6 10h12"/></svg>
+            </div>
+            <h3>Yoga y movilidad</h3>
+            <p>Recupera, gana flexibilidad y previene lesiones. Ideal para complementar tu entrenamiento.</p>
+          </article>
+          <article class="clase">
+            <div class="clase__icono">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3>Spinning</h3>
+            <p>Música, luces y bicicleta. Cardio intenso y divertido con instructores que te motivan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIO -->
+    <section id="horario" class="seccion seccion--oscura">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <p class="etiqueta">Planifica tu semana</p>
+          <h2>Horario de clases</h2>
+        </div>
+        <div class="tabla-envoltorio">
+          <table class="horario">
+            <thead>
+              <tr><th>Hora</th><th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>07:00</td><td class="c-hiit">HIIT</td><td class="c-fuerza">Fuerza</td><td class="c-hiit">HIIT</td><td class="c-fuerza">Fuerza</td><td class="c-spin">Spinning</td></tr>
+              <tr><td>10:00</td><td class="c-yoga">Yoga</td><td>—</td><td class="c-yoga">Yoga</td><td>—</td><td class="c-yoga">Yoga</td></tr>
+              <tr><td>18:00</td><td class="c-fuerza">Fuerza</td><td class="c-spin">Spinning</td><td class="c-fuerza">Fuerza</td><td class="c-spin">Spinning</td><td class="c-hiit">HIIT</td></tr>
+              <tr><td>20:00</td><td class="c-spin">Spinning</td><td class="c-hiit">HIIT</td><td class="c-yoga">Movilidad</td><td class="c-hiit">HIIT</td><td class="c-fuerza">Fuerza</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANES -->
+    <section id="planes" class="seccion">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <p class="etiqueta">Sin permanencia</p>
+          <h2>Elige tu plan</h2>
+        </div>
+        <div class="planes">
+          <article class="plan">
+            <h3>Básico</h3>
+            <p class="plan__precio">29 €<span>/mes</span></p>
+            <ul>
+              <li>Acceso a sala de fuerza y cardio</li>
+              <li>Horario 6:00 – 23:00</li>
+              <li>Vestuarios y taquillas</li>
+            </ul>
+            <a href="#contacto" class="boton boton--borde">Elegir Básico</a>
+          </article>
+          <article class="plan plan--destacado">
+            <span class="plan__insignia">Más popular</span>
+            <h3>Completo</h3>
+            <p class="plan__precio">45 €<span>/mes</span></p>
+            <ul>
+              <li>Todo lo del plan Básico</li>
+              <li>Acceso 24/7</li>
+              <li>Clases dirigidas ilimitadas</li>
+              <li>Valoración física inicial</li>
+            </ul>
+            <a href="#contacto" class="boton boton--acento">Elegir Completo</a>
+          </article>
+          <article class="plan">
+            <h3>Premium</h3>
+            <p class="plan__precio">79 €<span>/mes</span></p>
+            <ul>
+              <li>Todo lo del plan Completo</li>
+              <li>4 sesiones de entrenador personal</li>
+              <li>Plan de nutrición</li>
+              <li>Toalla y bebida isotónica</li>
+            </ul>
+            <a href="#contacto" class="boton boton--borde">Elegir Premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / CONTACTO -->
+    <section id="contacto" class="cta">
+      <div class="contenedor cta__fila">
+        <div>
+          <h2>Tu primera semana es gratis</h2>
+          <p>Déjanos tu correo y te enviamos el pase de prueba al momento.</p>
+        </div>
+        <form class="cta__form" onsubmit="return false;">
+          <label for="email" class="sr-only">Correo electrónico</label>
+          <input type="email" id="email" placeholder="tu@correo.com" required>
+          <button type="submit" class="boton boton--oscuro">Quiero mi pase</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <div>
+        <a href="#" class="logo">FORJA<span>.</span></a>
+        <p>Av. del Deporte 45 · Valencia<br>Tel. 960 000 000</p>
+      </div>
+      <div>
+        <h4>Gimnasio</h4>
+        <a href="#clases">Clases</a>
+        <a href="#horario">Horario</a>
+        <a href="#planes">Planes</a>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="contenedor pie__legal">
+      <span>© 2026 Forja Gym</span>
+      <span class="version">v1.0.0</span>
+    </div>
+  </footer>
+
+</body>
+</html>
